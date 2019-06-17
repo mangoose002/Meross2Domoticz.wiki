@@ -6,11 +6,11 @@ To make it run, you need to install
 * MQTT broker => https://mosquitto.org/
 
 It requires 
-* mqtt node
-* request node
-* meross-cloud
+* mqtt node (npm install -g mqtt)
+* request node  (npm install -g request)
+* meross-cloud  (npm install -g meross-cloud)
 
-Where everything is installed, you need to complete the last 3 steps:
+When everything is installed, you need to complete the last 3 steps:
 1) Fill the config.json with the required information
 2) Run pm2 start ./meross2domoticz.js
 3) Run pm2 save
