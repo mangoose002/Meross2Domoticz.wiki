@@ -6,9 +6,9 @@ To make it run, you need to install
 * MQTT broker => https://mosquitto.org/
 
 It requires 
-* mqtt node (npm install -g mqtt)
-* request node  (npm install -g request)
-* meross-cloud  (npm install -g meross-cloud)
+* mqtt node (npm install mqtt)
+* request node  (npm install request)
+* meross-cloud  (npm install meross-cloud)
 
 When everything is installed, you need to complete the last 3 steps:
 1) Fill the config.json with the required information
