@@ -1,5 +1,7 @@
 How to install:
 
+Create at a "Dummy hardware" in Domoticz.
+
 To make it run, you need to install
 * NodeJS => https://nodejs.org/en/
 * pm2 => http://pm2.keymetrics.io/
